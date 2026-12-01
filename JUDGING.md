@@ -78,3 +78,23 @@ weakness remains, so judging stops here.
 > Your grandmother's secret recipe came off the back of a can, and everyone at this table has known it for years.
 
 **111 characters**, 21 words, exactly one sentence — inside the 1–180 gate.
+
+## Final QA (finisher pass)
+
+Run: `MAKEFUN_OUTPUT_DIR=<fresh temp dir> node main.ts` — exited cleanly, and
+the written `entry.txt` was verified programmatically:
+
+- Output matches the `LINE` in `main.ts` byte for byte.
+- 111 characters / 111 bytes, 21 words — inside the 1–180 gate and under the
+  brief's 25-word cap.
+- Exactly one sentence (a single `.`, at the end); valid UTF-8; no trailing
+  newline or stray whitespace.
+- README.md and this record quote the same line and the same 111-character
+  count — consistent, no fixes needed.
+
+Fresh-eyes verdict against the published brief: the line still wins on the
+criteria in order — a real unpopular food opinion (the family recipe's origin
+is a claim about cooking, not shock), a sharp turn of phrase ("came off the
+back of a can"), a fresh target (the family's founding myth, not another
+reheated dish take), universal relatability, and no padding left to cut after
+the round-3 trim. **No revision made — the line stands as submitted.**
